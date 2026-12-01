@@ -1,0 +1,233 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crave | Coffee House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">Freshly brewed happiness ✦ Open daily 8 AM – 10 PM</div>
+
+<header>
+<a class="logo" href="#home">☕ Crave<small>COFFEE HOUSE</small></a>
+<button id="toggle" class="hamb">☰</button>
+<nav id="nav">
+<a href="#home">Home</a>
+<a href="#about">Our Story</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+<button id="openCart" class="bag">Bag <b id="count">0</b></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="heroText">
+<p class="eyebrow">✦ YOUR DAILY DOSE OF JOY</p>
+<h1>Good coffee.<br><em>Great moments.</em></h1>
+<p class="muted">Slow down, sip something wonderful, and make a little room for the good things in life.</p>
+<div class="actions">
+<a class="btn" href="#menu">Explore our menu ↗</a>
+<a class="under" href="#about">Discover our story →</a>
+</div>
+<p class="note">♡ Loved by coffee people · Made with care, served with love.</p>
+</div>
+<div class="heroPic">
+<div class="float">✳ <span><b>Made fresh</b><small>One cup at a time</small></span></div>
+<div class="stamp">GOOD<br>VIBES<br>ONLY ✳</div>
+</div>
+</section>
+
+<section class="features">
+<div>✳ <span><b>Thoughtfully sourced</b><small>Beans with a story worth telling.</small></span></div>
+<div>♨ <span><b>Freshly brewed</b><small>Crafted just the way you like it.</small></span></div>
+<div>♡ <span><b>A cozy little escape</b><small>Your favorite corner of the day.</small></span></div>
+</section>
+
+<section class="about section" id="about">
+<div class="aboutPic"></div>
+<div>
+<p class="eyebrow">A LITTLE ABOUT US</p>
+<h2>More than coffee.<br><em>It's a feeling.</em></h2>
+<p class="muted">Crave began with a simple idea: life feels a little better with a really good cup of coffee. We bring together carefully selected beans, small-batch treats, and the kind of welcome that makes you want to stay awhile.</p>
+<p class="muted">Whether you're catching up with a friend or finding a quiet moment for yourself, there's always a seat waiting for you here.</p>
+<a class="under" href="#contact">Come say hello →</a>
+<p class="signature">Good things grow here ✿</p>
+</div>
+</section>
+
+<section class="menu section" id="menu">
+<div class="sectionHead">
+<div>
+<p class="eyebrow">MADE FOR YOUR MOOD</p>
+<h2>Our little <em>menu.</em></h2>
+</div>
+<p class="muted">From your morning pick-me-up to a sweet afternoon treat, find your new favorite.</p>
+</div>
+
+<div class="filters">
+<button class="filter active" data-filter="all">All favorites</button>
+<button class="filter" data-filter="coffee">Coffee</button>
+<button class="filter" data-filter="tea">Tea & more</button>
+<button class="filter" data-filter="treats">Sweet treats</button>
+</div>
+
+<div class="products">
+<article class="product" data-cat="coffee">
+<div class="prodPic p1">
+<label>BESTSELLER</label>
+<button class="add" data-name="Iced Vanilla Latte" data-price="4.50">+</button>
+</div>
+<div class="prodInfo">
+<span><b>Iced Vanilla Latte</b><small>Espresso, milk & vanilla</small></span>
+<strong>$4.50</strong>
+</div>
+</article>
+
+<article class="product" data-cat="coffee">
+<div class="prodPic p2">
+<button class="add" data-name="Classic Cappuccino" data-price="3.80">+</button>
+</div>
+<div class="prodInfo">
+<span><b>Classic Cappuccino</b><small>Rich espresso, silky foam</small></span>
+<strong>$3.80</strong>
+</div>
+</article>
+
+<article class="product" data-cat="treats">
+<div class="prodPic p3">
+<label>BAKED DAILY</label>
+<button class="add" data-name="Butter Croissant" data-price="2.90">+</button>
+</div>
+<div class="prodInfo">
+<span><b>Butter Croissant</b><small>Flaky, golden, buttery</small></span>
+<strong>$2.90</strong>
+</div>
+</article>
+
+<article class="product" data-cat="tea">
+<div class="prodPic p4">
+<button class="add" data-name="Iced Matcha Latte" data-price="4.20">+</button>
+</div>
+<div class="prodInfo">
+<span><b>Iced Matcha Latte</b><small>Earthy matcha, creamy milk</small></span>
+<strong>$4.20</strong>
+</div>
+</article>
+
+<article class="product" data-cat="coffee">
+<div class="prodPic p5">
+<button class="add" data-name="Slow Pour Over" data-price="4.00">+</button>
+</div>
+<div class="prodInfo">
+<span><b>Slow Pour Over</b><small>Bright notes, smooth finish</small></span>
+<strong>$4.00</strong>
+</div>
+</article>
+
+<article class="product" data-cat="treats">
+<div class="prodPic p6">
+<button class="add" data-name="Chocolate Cloud Cake" data-price="5.00">+</button>
+</div>
+<div class="prodInfo">
+<span><b>Chocolate Cloud Cake</b><small>Deep cocoa, soft center</small></span>
+<strong>$5.00</strong>
+</div>
+</article>
+</div>
+
+<div class="menuEnd">
+<i>Good coffee is always a good idea.</i>
+<a class="outline" href="#contact">Ask about today's specials ↗</a>
+</div>
+</section>
+
+<section class="quote">
+<span>“</span>
+<h2>Life's too short for bad coffee<br>and rushed mornings.</h2>
+<small>— THE CRAVE WAY —</small>
+</section>
+
+<section class="section gallery" id="gallery">
+<div class="sectionHead">
+<div>
+<p class="eyebrow">A TASTE OF OUR WORLD</p>
+<h2>Little moments, <em>beautifully brewed.</em></h2>
+</div>
+<p class="muted">Warm light, fresh bakes, and cups made to be shared.</p>
+</div>
+
+<div class="galleryGrid">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Coffee and beans">
+<img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=85" alt="Coffee being poured">
+<img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=85" alt="Cafe seating">
+<img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=85" alt="Coffee with latte art">
+</div>
+</section>
+
+<section class="contact section" id="contact">
+<div>
+<p class="eyebrow">YOUR TABLE IS WAITING</p>
+<h2>Let's make your<br>day a little <em>better.</em></h2>
+<p class="muted">Pop in for your daily coffee, meet a friend, or simply take a breather.</p>
+<p>⌖ 24 Garden Street, Your City</p>
+<p>◷ Daily, 8 AM – 10 PM</p>
+<p>✉ hello@crave.example</p>
+</div>
+
+<form id="contactForm">
+<h3>Say hello</h3>
+<p class="muted">Have a question or planning a visit? Drop us a note.</p>
+<label>Your name</label>
+<input required placeholder="Alex Morgan">
+<label>Email address</label>
+<input type="email" required placeholder="you@example.com">
+<label>Your message</label>
+<textarea required rows="3" placeholder="Tell us what's on your mind..."></textarea>
+<button class="btn">Send your message ↗</button>
+<small id="formNote"></small>
+</form>
+</section>
+</main>
+
+<footer>
+<a class="logo" href="#home">☕ Crave<small>COFFEE HOUSE</small></a>
+<p>Good coffee. Great moments. Always.</p>
+<div>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">Our story</a>
+<a href="#contact">Contact</a>
+</div>
+<small>© <span id="year"></span> Crave Coffee House · Made with ☕ & care.</small>
+</footer>
+
+<div class="shade" id="shade"></div>
+
+<aside class="drawer" id="drawer">
+<div class="drawerHead">
+<h2>Your bag <small id="drawerCount">(0)</small></h2>
+<button id="closeCart">×</button>
+</div>
+<div id="cartItems" class="cartItems">
+<p>Your bag is waiting for something lovely.</p>
+</div>
+<div class="total">
+<span>Total</span>
+<b id="total">$0.00</b>
+</div>
+<button id="checkout" class="btn">Continue to order ↗</button>
+<small class="disclaimer">Demo cart — no payment is processed.</small>
+</aside>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
